@@ -176,7 +176,7 @@ May 2027
 <br>
 
 ## **Projects**
-### See my programming skills in action through my passion projects, ranging from fun games to play in your downtime to ways to organize your life!
+### See my project management and programming skills in action through my passion projects, ranging from a real escape room to ways to organize your life!
 
 <br>
 
