@@ -84,10 +84,10 @@
 ### **University of Illinois Urbana-Champaign**  
 _Bachelor of Science in Computer Science with a Minor in Game Studies and Design_  
 May 2027  
-- GPA: 3.8/4.0
-- Relevant coursework: Interactive Computer Graphics, Game Development, Data Structures, Systems Programming, Algorithms & Models of Computation, Computer Architecture, Programming Languages & Compilers
-- Honors: Dean’s List, James Scholar, Legacy Learning & Service Scholarship, State Farm Computer Science Scholarship
-- Campus Involvement: ACM@UIUC (Infrastructure Chair & Social Lead), HackIllinois (Co-Director), BUILT by Colorstack (Social Director), Adventure Club (Membership Director), Women in Computer Science (social team)
+- GPA: 3.83/4.0
+- Relevant Coursework: User Interface Design, Interactive Computer Graphics, Game Development, Applied Machine Learning, Tech and Advertising Campaigns, Algorithms & Models of Computation, Data Structures, Systems Programming
+- Honors: Dean’s List, Gates Scholar, James Scholar, Legacy Learning & Service Scholarship, State Farm CS Scholarship
+- Campus Involvement: ACM@UIUC (Infrastructure Chair & Social Lead), HackIllinois (Co-Director), BUILT by ColorStack (Social Director), Adventure Club (Membership Director), Women in Computer Science (Social Team)
 
 <br>
 
@@ -180,10 +180,13 @@ May 2027
 
 <br>
 
-### **Recipe Sorter** - HTML, CSS, and JavaScript
-- Built a data-driven recipe management platform focused on improving organization through real-time search and filtering
-- Implemented dynamic filtering and sorting functionality based on user feedback, improving usability and personalization
-- Automated data synchronization with Google Apps Script, eliminating manual updates and reducing maintenance overhead
+### **Riggs Beer Company Escape Room (INFO 418)** — Project Manager & Puzzle Designer
+As a Project Manager for this escape room, I spearheaded end-to-end development and delivery of the 7-puzzle escape room installed at Riggs Beer Company for public taproom play, driving 20+ contributors across prototype milestones to launch on schedule. I also built and ran all PM infrastructure from scratch (Microsoft Teams Planner, weekly check-in tracker, and team Discord), conducting weekly task audits and covering teammate deliverables as needed to prevent delays. As a puzzle designer, I designed and helped fabricate a physical logic-style puzzle, driving continuous overhauls across 4 rounds of stakeholder and user playtesting to reduce text, balance difficulty, and make the experience more engaging.
+
+<br>
+
+### **Recipe Sorter** — Fullstack Developer (HTML, CSS, JavaScript, Google Apps Script)
+As the Fullstack Developer for this project, I built and deployed a recipe web app on GitHub Pages featuring client-side multi-criteria filtering across 50+ tags in 6 categories, iterating on filter taxonomy and UI from user feedback to streamline discovery. To achieve this, I integrated a serverless Google Apps Script JSON API via async Fetch calls to dynamically render live recipe data and empty states, decoupling content updates from code deployments to eliminate manual maintenance.
 
 <a href="https://krivera28.github.io/Recipe_Sorter/" style="text-decoration: none;">
     <button style="background-color: #784B84; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">
@@ -194,9 +197,7 @@ May 2027
 <br>
 
 ### **Gamify** - Java, HTML, CSS, TypeScript, Node.js, and Vue.js
-- Designed and developed a productivity web app that uses gamification to encourage consistent task completion
-- Built a dynamic achievement-tracking system with real-time progress updates and rewards to support user engagement
-- Managed project milestones, task delegation, and feature integration across the development process
+As a Frontend Developer and Project Manager for Gamify, I designed and developed a productivity web application that gamifies daily task management to encourage long-term user engagement. I created a dynamic progress tracking system that visualizes user achievements through real-time data updates and rewards. In addition to development responsibilities, I managed project milestones, delegated tasks, and coordinated feature integration efforts to deliver a cohesive and engaging user experience!
 
 <a href="https://github.com/krivera28/gamify" style="text-decoration: none;">
     <button style="background-color: #784B84; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">
@@ -207,8 +208,7 @@ May 2027
 <br>
 
 ### **Whisper From the Forest** - Unreal Engine Blueprints
-- Designed gameplay systems and level progression, balancing exploration, pacing, and difficulty to improve player engagement
-- Conducted playtesting sessions and incorporated player feedback to iterate on mechanics, usability, and overall experience
+As a UI/UX and Level Designer for this project, I designed gameplay systems and level progression while balancing exploration, pacing, and difficulty to improve player engagement. I also conducted playtesting sessions and incorporated player feedback to iterate on game mechanics, usability, and the overall player experience.
 
 <a href="https://github.com/HansMang/WhisperFromTheForest" style="text-decoration: none;">
     <button style="background-color: #784B84; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">
@@ -225,8 +225,7 @@ May 2027
 <br>
 
 ## **Skills**
-- **Programming Languages & Libraries:** C/C++, Java, Python, HTML/CSS, JavaScript, p5.js, Numpy, Pandas, SciPy
-- **Tools:** Git/GitHub, Jira, Confluence, VS Code, IntelliJ, Docker, Notion, Canva, Figma, Unreal Engine, Unity, Devin, Excel, LaTex
-
+- **Programming Languages & Libraries:** Python, C/C++, Java, HTML/CSS, JavaScript, p5.js, NumPy, Pandas, SciPy, Matplotlib
+- **Tools:** Jira, Confluence, Git/GitHub, VS Code, Docker, Notion, Canva, Figma, Unreal Engine, Unity, Devin, Excel, LaTeX
 <br>
 
